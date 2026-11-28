@@ -252,6 +252,10 @@ entities:
   - pub_id: auto_scrolling
     github_id: KeepAscent/auto_scrolling
     category: packages
+  - name: Casama
+    homepage: https://casama.ai
+    github_id: casama-ai/casama
+    category: projects
   # TOOLS
   - name: flutter_distributor
     github_id: leanflutter/flutter_distributor
